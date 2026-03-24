@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(DEBUG=1 node:*)",
+      "Bash(node:*)"
+    ]
+  }
+}

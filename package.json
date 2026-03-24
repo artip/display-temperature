@@ -1,0 +1,17 @@
+{
+  "name": "weather-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI that tells you the current temperature for your location",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "weather": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "web": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
